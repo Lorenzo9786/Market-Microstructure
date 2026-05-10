@@ -1,0 +1,18 @@
+# Exclude everything by default
+*
+
+# Un-exclude the three folders we want to publish
+!v9_final/
+!v9_plots/
+!v9_presentation/
+!.gitignore
+
+# Within v9_final, exclude temp/cache artefacts
+v9_final/__pycache__/
+v9_final/**/__pycache__/
+v9_final/*.pyc
+v9_final/data/
+v9_final/_ensemble_summary.py
+
+# Never commit raw LOB CSVs
+*.csv

@@ -1,0 +1,6 @@
+Stock,Strategy,Params,Train Improv (%),Holdout Improv (%),Retention Ratio,Test Improv (%),Train Buy α (bps),Train Sell α (bps),TWAP Cost,Algo Cost
+AMZN,AdaptiveDeadline,"{'improvement_bps': 1.0, 'deadline_frac': 0.8}",58.85,55.69,0.946,,1.82,1.82,28.0,11.7878
+GOOG,Ensemble,"{'min_votes': 3, 'deadline_frac': 0.7}",71.56,79.63,1.113,,1.69,2.05,58.0,14.6814
+INTC,Ensemble,"{'min_votes': 3, 'deadline_frac': 0.7}",105.26,108.67,1.032,,2.1,1.96,2.0,-0.1668
+MSFT,Ensemble,"{'min_votes': 3, 'deadline_frac': 0.7}",125.46,104.83,0.836,,1.83,2.07,2.0,-0.3703
+AAPL,Ensemble,"{'min_votes': 3, 'deadline_frac': 0.7}",327.91,377.43,1.151,,2.13,1.7,4.0,-9.7105
